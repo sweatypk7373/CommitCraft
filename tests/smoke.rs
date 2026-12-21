@@ -1,0 +1,1 @@
+#[test]fn conventional_messages(){assert!(valid("feat(api): add pagination"));assert!(valid("fix!: prevent data loss"));assert!(!valid("feature: add thing"));assert!(!valid("feat: "));}
